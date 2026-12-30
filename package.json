@@ -1,0 +1,12 @@
+{
+  "name": "asset-sim-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "자산 변화 시뮬레이터 (개인용 정적 웹앱)",
+  "scripts": {
+    "test": "node --test",
+    "start": "node scripts/serve.mjs",
+    "stamp": "node scripts/stamp-sw.mjs"
+  }
+}
