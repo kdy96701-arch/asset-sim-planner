@@ -17,11 +17,11 @@ GitHub Pages와 같은 하위 경로로 확인하려면 `node scripts/serve.mjs 
 
 ## GitHub Pages 배포
 
-1. 이 폴더의 내용을 저장소의 `main` 브랜치에 올립니다.
-2. 저장소 **Settings → Pages**에서 **Deploy from a branch**, `main`, `/ (root)`를 고릅니다.
-3. 잠시 뒤 `https://<사용자>.github.io/<저장소>/`에서 열립니다. 모든 경로가 상대 경로라 따로 고칠 것은 없습니다.
+1. 저장소 **Settings → Pages → Source**에서 **GitHub Actions**를 고릅니다.
+2. `main` 브랜치에 올리면 `.github/workflows/pages.yml`이 테스트를 돌리고, 통과하면 배포합니다. 진행 상황은 **Actions** 탭에 나옵니다.
+3. `https://<사용자>.github.io/<저장소>/`에서 열립니다. 모든 경로가 상대 경로라 따로 고칠 것은 없습니다.
 
-**파일을 고친 뒤에는 `node scripts/stamp-sw.mjs`를 실행하고 올리세요.** 서비스 워커 버전이 바뀌어야 이미 설치한 기기에 "새 버전이 준비되었습니다" 알림이 뜹니다. 빠뜨리면 테스트가 실패합니다.
+**파일을 고친 뒤에는 `node scripts/stamp-sw.mjs`를 실행하고 올리세요.** 서비스 워커 버전이 바뀌어야 이미 설치한 기기에 "새 버전이 준비되었습니다" 알림이 뜹니다. 빠뜨리면 테스트가 실패해 배포되지 않습니다.
 
 - **아이폰**: Safari에서 열고 공유 → 홈 화면에 추가
 - **PC(Chrome/Edge)**: 주소창 오른쪽의 설치 아이콘
